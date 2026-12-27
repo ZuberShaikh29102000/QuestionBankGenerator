@@ -1,0 +1,200 @@
+[
+  {
+    "no": 1,
+    "type": "MCQ",
+    "difficulty": "easy",
+    "bloom_level": "Remember",
+    "question": "Which term best completes this statement? _____ is a pigment that absorbs mainly red and blue light.",
+    "options": [
+      {
+        "text": "glycolysis",
+        "correct": false
+      },
+      {
+        "text": "carbon dioxide",
+        "correct": false
+      },
+      {
+        "text": "NADPH",
+        "correct": false
+      },
+      {
+        "text": "chlorophyll",
+        "correct": true
+      }
+    ],
+    "answer": "chlorophyll",
+    "explanation": "The text uses \"chlorophyll\" in this statement.",
+    "source_line": "Chlorophyll is a pigment that absorbs mainly red and blue light.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 2,
+    "type": "MCQ",
+    "difficulty": "medium",
+    "bloom_level": "Remember",
+    "question": "Which term best completes this statement? Very high temperatures reduce the rate of _____ because the enzymes involved lose their shape.",
+    "options": [
+      {
+        "text": "photosynthesis",
+        "correct": true
+      },
+      {
+        "text": "chlorophyll",
+        "correct": false
+      },
+      {
+        "text": "cellular respiration",
+        "correct": false
+      },
+      {
+        "text": "dry conditions",
+        "correct": false
+      }
+    ],
+    "answer": "photosynthesis",
+    "explanation": "The text uses \"photosynthesis\" in this statement.",
+    "source_line": "Very high temperatures reduce the rate of photosynthesis because the enzymes involved lose their shape.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 3,
+    "type": "MCQ",
+    "difficulty": "easy",
+    "bloom_level": "Remember",
+    "question": "Which term best completes this statement? _____ is the process by which cells release energy from glucose.",
+    "options": [
+      {
+        "text": "dry conditions",
+        "correct": false
+      },
+      {
+        "text": "cellular respiration",
+        "correct": true
+      },
+      {
+        "text": "carbon dioxide",
+        "correct": false
+      },
+      {
+        "text": "chemical energy",
+        "correct": false
+      }
+    ],
+    "answer": "cellular respiration",
+    "explanation": "The text uses \"cellular respiration\" in this statement.",
+    "source_line": "Cellular respiration is the process by which cells release energy from glucose.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 4,
+    "type": "MCQ",
+    "difficulty": "medium",
+    "bloom_level": "Remember",
+    "question": "Which term best completes this statement? Oxygen produced by photosynthesis is used in _____, and carbon dioxide released by respiration can be used in photosynthesis.",
+    "options": [
+      {
+        "text": "aerobic respiration",
+        "correct": true
+      },
+      {
+        "text": "chemical energy",
+        "correct": false
+      },
+      {
+        "text": "NADPH",
+        "correct": false
+      },
+      {
+        "text": "mitochondria",
+        "correct": false
+      }
+    ],
+    "answer": "aerobic respiration",
+    "explanation": "The text uses \"aerobic respiration\" in this statement.",
+    "source_line": "Oxygen produced by photosynthesis is used in aerobic respiration, and carbon dioxide released by respiration can be used in photosynthesis.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 5,
+    "type": "Short answer",
+    "difficulty": "medium",
+    "bloom_level": "Understand",
+    "question": "Give the reason for this: \"Very high temperatures reduce the rate of photosynthesis.\"",
+    "options": [],
+    "answer": "Because the enzymes involved lose their shape.",
+    "explanation": "The text gives this reason directly.",
+    "source_line": "Very high temperatures reduce the rate of photosynthesis because the enzymes involved lose their shape.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 6,
+    "type": "Short answer",
+    "difficulty": "easy",
+    "bloom_level": "Remember",
+    "question": "What is photosynthesis?",
+    "options": [],
+    "answer": "Photosynthesis is the process by which green plants convert light energy into chemical energy.",
+    "explanation": "This sentence defines photosynthesis.",
+    "source_line": "Photosynthesis is the process by which green plants convert light energy into chemical energy.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 7,
+    "type": "Short answer",
+    "difficulty": "hard",
+    "bloom_level": "Understand",
+    "question": "Give the reason for this: \"Aerobic respiration releases more energy.\"",
+    "options": [],
+    "answer": "Because glucose is broken down completely into carbon dioxide and water.",
+    "explanation": "The text gives this reason directly.",
+    "source_line": "Aerobic respiration releases more energy because glucose is broken down completely into carbon dioxide and water.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 8,
+    "type": "Long answer",
+    "difficulty": "medium",
+    "bloom_level": "Understand",
+    "question": "Explain photosynthesis in detail, using specific points.",
+    "options": [],
+    "answer": "Photosynthesis is the process by which green plants convert light energy into chemical energy. Several factors limit the rate of photosynthesis. At low light intensity, the rate of photosynthesis rises as light intensity increases. Very high temperatures reduce the rate of photosynthesis because the enzymes involved lose their shape.",
+    "explanation": "These are the main points the text makes about photosynthesis.",
+    "source_line": "Photosynthesis is the process by which green plants convert light energy into chemical energy.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 9,
+    "type": "Long answer",
+    "difficulty": "hard",
+    "bloom_level": "Analyse",
+    "question": "Compare photosynthesis and cellular respiration, and explain how they are related.",
+    "options": [],
+    "answer": "Photosynthesis stores energy in glucose, while respiration releases that energy. Oxygen produced by photosynthesis is used in aerobic respiration, and carbon dioxide released by respiration can be used in photosynthesis. Cellular respiration is the process by which cells release energy from glucose. Glycolysis is the first stage of cellular respiration and takes place in the cytoplasm.",
+    "explanation": "A full answer uses these points and says how they connect.",
+    "source_line": "Photosynthesis stores energy in glucose, while respiration releases that energy.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  },
+  {
+    "no": 10,
+    "type": "Long answer",
+    "difficulty": "medium",
+    "bloom_level": "Understand",
+    "question": "Explain cellular respiration in detail, using specific points.",
+    "options": [],
+    "answer": "Cellular respiration is the process by which cells release energy from glucose. Glycolysis is the first stage of cellular respiration and takes place in the cytoplasm.",
+    "explanation": "These are the main points the text makes about cellular respiration.",
+    "source_line": "Cellular respiration is the process by which cells release energy from glucose.",
+    "source_check": "supported",
+    "checked_by": "word check only"
+  }
+]

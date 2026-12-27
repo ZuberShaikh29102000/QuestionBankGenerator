@@ -1,0 +1,15 @@
+Photosynthesis and Respiration
+
+Photosynthesis is the process by which green plants convert light energy into chemical energy. It takes place in the chloroplasts, which contain a green pigment called chlorophyll. Chlorophyll is a pigment that absorbs mainly red and blue light. Leaves look green because chlorophyll reflects green light instead of absorbing it.
+
+The light-dependent reactions occur in the thylakoid membranes. In these reactions, water molecules are split and oxygen is released as a by-product. The energy captured from light is stored in two molecules, ATP and NADPH.
+
+The Calvin cycle is a series of reactions that takes place in the stroma. The Calvin cycle uses ATP and NADPH from the light-dependent reactions to turn carbon dioxide into glucose. The enzyme RuBisCO fixes carbon dioxide during the first step of the Calvin cycle.
+
+Several factors limit the rate of photosynthesis. At low light intensity, the rate of photosynthesis rises as light intensity increases. Very high temperatures reduce the rate of photosynthesis because the enzymes involved lose their shape. Plants close their stomata in dry conditions, which reduces the supply of carbon dioxide.
+
+Cellular respiration is the process by which cells release energy from glucose. Aerobic respiration requires oxygen and takes place mainly in the mitochondria. Mitochondria are the organelles that produce most of the ATP in a cell. Anaerobic respiration occurs without oxygen and releases much less energy than aerobic respiration. In yeast, anaerobic respiration produces ethanol and carbon dioxide.
+
+Glycolysis is the first stage of cellular respiration and takes place in the cytoplasm. During glycolysis, one glucose molecule is split into two molecules of pyruvate. Aerobic respiration releases more energy because glucose is broken down completely into carbon dioxide and water.
+
+Photosynthesis and respiration are linked. Photosynthesis stores energy in glucose, while respiration releases that energy. Oxygen produced by photosynthesis is used in aerobic respiration, and carbon dioxide released by respiration can be used in photosynthesis.

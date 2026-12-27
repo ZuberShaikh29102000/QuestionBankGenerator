@@ -1,0 +1,7 @@
+[server]
+# Only this computer can open the app: it can spend the API key set in the environment.
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
